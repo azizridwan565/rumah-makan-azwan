@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core PRD & Stitch Design System Tokens */
+  --color-primary: #E07A2F;
+  --color-secondary: #A94F16;
+  --color-surface: #0F0D0C;
+  --color-surface-container: #1B1715;
+  --color-outline: #473C1F;
+  --color-outline-variant: #3D2D23;
+
+  /* Named Culinary Editorial Tokens */
+  --color-copper-accent: #E07A2F;
+  --color-copper-deep: #A94F16;
+  --color-copper-hairline: #473C1F;
+  --color-cream-ink: #F3ECE4;
+  --color-cream-muted: #CBC5C3;
+  --color-espresso-card: #1B1715;
+  --color-obsidian-ground: #0F0D0C;
+
+  /* Semantic Status Colors */
+  --color-success: #2E7D32;
+  --color-warning: #D97706;
+  --color-error: #BA1A1A;
+
+  /* Typography Families */
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Raleway", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #0F0D0C;
+    color: #F3ECE4;
+    font-family: var(--font-sans);
+  }
+
+  /* Custom subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0F0D0C;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #3D2D23;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #E07A2F;
+  }
+}
+
+@keyframes modalReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-modal-reveal {
+  animation: modalReveal 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
